@@ -49,8 +49,11 @@ export default function SmoothScrollProvider({
     };
   }, []);
 
+  // eslint-disable-next-line react-hooks/refs
+  const scrollValue = lenisRef.current;
+
   return (
-    <SmoothScrollContext.Provider value={lenisRef.current}>
+    <SmoothScrollContext.Provider value={scrollValue}>
       {children}
     </SmoothScrollContext.Provider>
   );

@@ -70,7 +70,7 @@ export default function Testimonials() {
                   </div>
 
                   <p className="text-base md:text-lg text-primary-text font-medium leading-relaxed mb-8 italic">
-                    "{testimonials[activeIndex].quote}"
+                    &ldquo;{testimonials[activeIndex].quote}&rdquo;
                   </p>
 
                   <div className="space-y-1">

@@ -5,7 +5,7 @@ import Container from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
 import Card from "../ui/Card";
 import Modal from "../ui/Modal";
-import { Microscope, FlaskConical, LayoutGrid, Award, Sliders } from "lucide-react";
+import { Microscope, FlaskConical, Award, Sliders } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const labsData = [
@@ -73,7 +73,7 @@ export default function Laboratory() {
         {/* Grid display */}
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           <AnimatePresence mode="popLayout">
-            {filteredLabs.map((lab, index) => {
+            {filteredLabs.map((lab) => {
               const Icon = lab.icon;
               return (
                 <motion.div

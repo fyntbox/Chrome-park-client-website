@@ -3,7 +3,7 @@
 import Container from "../ui/Container";
 import Button from "../ui/Button";
 import FadeUp from "../animations/FadeUp";
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function CTA() {
   return (

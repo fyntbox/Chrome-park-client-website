@@ -4,7 +4,7 @@ import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import FadeUp from "@/components/animations/FadeUp";
 import Stagger, { StaggerItem } from "@/components/animations/Stagger";
-import { ShieldCheck, Award, Heart, Sparkles, Microscope, Users } from "lucide-react";
+import { ShieldCheck, Award, Sparkles, Users } from "lucide-react";
 
 export const metadata = {
   title: "About Our Research Centre",

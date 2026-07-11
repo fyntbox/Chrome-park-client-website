@@ -2,14 +2,13 @@
 
 import { useState } from "react";
 import Container from "@/components/ui/Container";
-import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Modal from "@/components/ui/Modal";
 import FadeUp from "@/components/animations/FadeUp";
 import Stagger, { StaggerItem } from "@/components/animations/Stagger";
-import { Search, Calendar, FileText, ArrowRight, Download } from "lucide-react";
+import { Search, Calendar, FileText, Download } from "lucide-react";
 
 const allPublications = [
   {

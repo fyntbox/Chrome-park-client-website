@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Logo from "./Logo";
 import Button from "../ui/Button";
 import Container from "../ui/Container";
@@ -37,11 +37,6 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  // Close mobile menu on route change
-  useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [pathname]);
 
   return (
     <>
@@ -133,6 +128,7 @@ export default function Navbar() {
                     <Link
                       key={link.name}
                       href={link.href}
+                      onClick={() => setMobileMenuOpen(false)}
                       className={clsx(
                         "text-base font-medium py-1.5 border-b border-border-custom/50",
                         isActive ? "text-primary font-semibold" : "text-secondary-text"
@@ -145,10 +141,10 @@ export default function Navbar() {
               </nav>
 
               <div className="flex flex-col gap-4 mt-auto">
-                <Button href="/contact" variant="outline" className="w-full">
+                <Button href="/contact" variant="outline" className="w-full" onClick={() => setMobileMenuOpen(false)}>
                   Inquire
                 </Button>
-                <Button href="/programs" variant="secondary" className="w-full">
+                <Button href="/programs" variant="secondary" className="w-full" onClick={() => setMobileMenuOpen(false)}>
                   Apply Now
                 </Button>
               </div>
