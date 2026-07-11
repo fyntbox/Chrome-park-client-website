@@ -6,6 +6,7 @@ import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Modal from "@/components/ui/Modal";
+import Dropdown from "@/components/ui/Dropdown";
 import FadeUp from "@/components/animations/FadeUp";
 import Stagger, { StaggerItem } from "@/components/animations/Stagger";
 import { Search, Calendar, FileText, Download } from "lucide-react";
@@ -134,17 +135,14 @@ export default function PublicationsPage() {
                 <label className="block text-xs font-bold text-slate-400 uppercase tracking-wider">
                   Category
                 </label>
-                <select
+                <Dropdown
                   value={selectedCategory}
-                  onChange={(e) => setSelectedCategory(e.target.value)}
-                  className="w-full p-2 border border-border-custom bg-white rounded-md text-sm text-primary-text focus:outline-none focus:ring-1 focus:ring-accent/50 focus:border-accent"
-                >
-                  {categories.map((cat) => (
-                    <option key={cat} value={cat}>
-                      {cat === "all" ? "All Categories" : cat}
-                    </option>
-                  ))}
-                </select>
+                  onChange={setSelectedCategory}
+                  options={categories.map((cat) => ({
+                    value: cat,
+                    label: cat === "all" ? "All Categories" : cat,
+                  }))}
+                />
               </div>
 
               {/* Year Filter */}
@@ -152,17 +150,14 @@ export default function PublicationsPage() {
                 <label className="block text-xs font-bold text-slate-400 uppercase tracking-wider">
                   Year
                 </label>
-                <select
+                <Dropdown
                   value={selectedYear}
-                  onChange={(e) => setSelectedYear(e.target.value)}
-                  className="w-full p-2 border border-border-custom bg-white rounded-md text-sm text-primary-text focus:outline-none focus:ring-1 focus:ring-accent/50 focus:border-accent"
-                >
-                  {years.map((yr) => (
-                    <option key={yr} value={yr}>
-                      {yr === "all" ? "All Years" : yr}
-                    </option>
-                  ))}
-                </select>
+                  onChange={setSelectedYear}
+                  options={years.map((yr) => ({
+                    value: yr,
+                    label: yr === "all" ? "All Years" : yr,
+                  }))}
+                />
               </div>
             </div>
 
