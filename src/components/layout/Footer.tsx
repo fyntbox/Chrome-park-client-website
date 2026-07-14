@@ -1,6 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import Container from "../ui/Container";
-import { Microscope, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,9 +13,15 @@ export default function Footer() {
         <Container className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8">
           {/* Brand Info */}
           <div className="lg:col-span-2 space-y-6">
-            <div className="flex items-center gap-2 text-white">
-              <div className="flex items-center justify-center w-9 h-9 rounded-md bg-accent text-white">
-                <Microscope className="w-5 h-5" />
+            <div className="flex items-center gap-3 text-white">
+              <div className="relative flex items-center justify-center w-9 h-9">
+                <Image
+                  src="/logo-chromepark.png"
+                  alt="Chromopark Logo"
+                  width={36}
+                  height={34}
+                  className="object-contain"
+                />
               </div>
               <span className="text-lg font-bold tracking-tight">
                 CHROMOPARK

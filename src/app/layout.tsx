@@ -54,7 +54,7 @@ export default function RootLayout({
               "@type": "EducationalOrganization",
               "name": "Chromopark Research Centre",
               "url": "https://chromopark.org",
-              "logo": "https://chromopark.org/logo.png",
+              "logo": "https://chromopark.org/logo-chromepark.png",
               "contactPoint": {
                 "@type": "ContactPoint",
                 "telephone": "+91-98765-43210",
