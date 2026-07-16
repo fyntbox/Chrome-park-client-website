@@ -88,7 +88,7 @@ export default function ContactPage() {
                   <MapPin className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-primary-text mb-1">Our Location</h4>
-                    <p className="leading-relaxed">Chromopark Research Centre, Science Park Avenue, India</p>
+                    <p className="leading-relaxed">143/63, Thuraiyur Road, Namakkal - 637 001.</p>
                   </div>
                 </Card>
 
@@ -96,7 +96,7 @@ export default function ContactPage() {
                   <Phone className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-primary-text mb-1">Call Us</h4>
-                    <p className="leading-relaxed">+91 98765 43210</p>
+                    <p className="leading-relaxed">+91 99402 92388</p>
                   </div>
                 </Card>
 
@@ -104,7 +104,7 @@ export default function ContactPage() {
                   <Mail className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-bold text-primary-text mb-1">Email</h4>
-                    <p className="leading-relaxed">info@chromopark.org</p>
+                    <p className="leading-relaxed">chromoparkrl@gmail.com</p>
                   </div>
                 </Card>
 
@@ -118,11 +118,11 @@ export default function ContactPage() {
                 </Card>
               </div>
 
-              {/* Google Maps Embed Mockup (Stylized representation) */}
+              {/* Google Maps Embed */}
               <div className="w-full h-64 rounded-md overflow-hidden border border-border-custom  relative">
                 <iframe
                   title="Chromopark Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153403!3d-37.81627977975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d4c2b349649%3A0xb6899234e561db11!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sin!4v1625482312015!5m2!1sen!2sin"
+                  src="https://maps.google.com/maps?q=143/63,%20Thuraiyur%20Road,%20Namakkal%20-%20637%20001&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   className="w-full h-full border-0"
                   allowFullScreen
                   loading="lazy"
@@ -169,7 +169,7 @@ export default function ContactPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <Input
                       label="Phone Number"
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 99402 92388"
                       error={errors.phone?.message}
                       {...register("phone")}
                     />

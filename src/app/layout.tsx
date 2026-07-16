@@ -57,9 +57,9 @@ export default function RootLayout({
               "logo": "https://chromopark.org/logo-chromepark.png",
               "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+91-98765-43210",
+                "telephone": "+91-99402-92388",
                 "contactType": "Admissions & Inquiry",
-                "email": "info@chromopark.org",
+                "email": "chromoparkrl@gmail.com",
                 "areaServed": "IN",
                 "availableLanguage": ["English"]
               },

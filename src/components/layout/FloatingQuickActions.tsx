@@ -46,7 +46,7 @@ export default function FloatingQuickActions() {
     <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-3 items-end">
       {/* WhatsApp Action */}
       <motion.a
-        href="https://wa.me/919876543210"
+        href="https://wa.me/919940292388"
         target="_blank"
         rel="noopener noreferrer"
         whileHover={{ scale: 1.1 }}
@@ -59,7 +59,7 @@ export default function FloatingQuickActions() {
 
       {/* Call Action */}
       <motion.a
-        href="tel:+919876543210"
+        href="tel:+919940292388"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
         className="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center  hover:shadow-xl transition-shadow duration-300"

@@ -110,17 +110,17 @@ export default function Footer() {
               <li className="flex gap-2.5 items-start">
                 <MapPin className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                 <span className="leading-relaxed">
-                  Chromopark Research Centre, Science Park Avenue, India
+                  143/63, Thuraiyur Road, Namakkal - 637 001.
                 </span>
               </li>
               <li className="flex gap-2.5 items-center">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 99402 92388</span>
               </li>
               <li className="flex gap-2.5 items-center">
                 <Mail className="w-4 h-4 text-accent shrink-0" />
-                <a href="mailto:info@chromopark.org" className="hover:text-white transition-colors duration-200">
-                  info@chromopark.org
+                <a href="mailto:chromoparkrl@gmail.com" className="hover:text-white transition-colors duration-200">
+                  chromoparkrl@gmail.com
                 </a>
               </li>
             </ul>
