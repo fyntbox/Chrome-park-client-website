@@ -87,7 +87,7 @@ export default function Welcome() {
             />
 
             <p className="text-secondary-text leading-relaxed">
-              Established in 2011, Chromopark Research Centre has evolved into a premier research institution recognized for its academic contribution. Our facility integrates state-of-the-art laboratory testing equipment with expert scientific consultancy to solve industrial research hurdles.
+              Established in 2008, Chromopark Research Centre has evolved into a premier research institution recognized for its academic contribution. Our facility integrates state-of-the-art laboratory testing equipment with expert scientific consultancy to solve industrial research hurdles.
             </p>
 
             <p className="text-secondary-text leading-relaxed">

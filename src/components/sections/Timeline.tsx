@@ -7,7 +7,7 @@ import Card from "../ui/Card";
 
 const milestones = [
   {
-    year: "2011",
+    year: "2008",
     title: "Chromopark Founded",
     description: "Launched our first laboratory space focused on Microbiology testing services.",
   },
@@ -45,7 +45,7 @@ export default function Timeline() {
         <SectionHeading
           eyebrow="Milestones"
           title="Our Journey Timeline"
-          description="A chronological look at our path of academic leadership, scientific research, and growth over 15 years."
+          description="A chronological look at our path of academic leadership, scientific research, and growth over 18 years."
         />
 
         {/* Timeline Path */}

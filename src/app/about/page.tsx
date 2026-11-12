@@ -78,7 +78,7 @@ export default function AboutPage() {
           </FadeUp>
           <FadeUp delay={0.1}>
             <p className="text-base md:text-lg text-secondary-text max-w-2xl mx-auto leading-relaxed">
-              Learn about our 15-year history of academic leadership, scientific research excellence, and our dedicated team of mentors.
+              Learn about our 18-year history of academic leadership, scientific research excellence, and our dedicated team of mentors.
             </p>
           </FadeUp>
         </Container>
@@ -90,7 +90,7 @@ export default function AboutPage() {
           <FadeUp className="space-y-6">
             <h2 className="text-2xl md:text-3xl font-bold text-primary">Our Story</h2>
             <p className="text-secondary-text leading-relaxed text-sm">
-              Chromopark Research Centre was founded in 2011 with the goal of providing state-of-the-art laboratory testing facilities and high-quality academic mentoring to life science students. Over the years, we have expanded from a single testing lab into a multi-departmental research hub serving hundreds of universities, research scholars, and corporate consultants.
+              Chromopark Research Centre was founded in 2008 with the goal of providing state-of-the-art laboratory testing facilities and high-quality academic mentoring to life science students. Over the years, we have expanded from a single testing lab into a multi-departmental research hub serving hundreds of universities, research scholars, and corporate consultants.
             </p>
             <p className="text-secondary-text leading-relaxed text-sm">
               We specialize in bridging the gap between theoretical university curriculums and practical, industry-grade research techniques, helping students and professionals build real-world lab skills.

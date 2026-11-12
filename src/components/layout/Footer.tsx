@@ -28,7 +28,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
-              A premier research organization built on 15+ years of excellence, dedicated to cutting-edge scientific research, academic project coaching, and advanced training in Life Sciences.
+              A premier research organization built on 18+ years of excellence, dedicated to cutting-edge scientific research, academic project coaching, and advanced training in Life Sciences.
             </p>
             <div className="flex items-center gap-4 text-slate-400">
               <a href="#" className="hover:text-accent transition-colors duration-200" aria-label="LinkedIn">

@@ -20,7 +20,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/10 bg-primary/5 text-primary text-xs font-semibold uppercase tracking-wider"
           >
             <Award className="w-3.5 h-3.5" />
-            15+ Years of Research Leadership
+            18+ Years of Research Leadership
           </motion.div>
 
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-primary-text leading-[1.1] tracking-tight">
@@ -44,16 +44,16 @@ export default function Hero() {
           {/* Core Trust Indicators */}
           <div className="pt-6 grid grid-cols-3 gap-6 max-w-lg">
             <div>
-              <span className="block text-2xl font-bold text-primary">35+</span>
-              <span className="text-xs text-secondary-text">Publications</span>
+              <span className="block text-2xl font-bold text-primary">500+</span>
+              <span className="text-xs text-secondary-text">PG Student Training</span>
             </div>
             <div>
-              <span className="block text-2xl font-bold text-primary">500+</span>
-              <span className="text-xs text-secondary-text">Scholars Trained</span>
+              <span className="block text-2xl font-bold text-primary">50+</span>
+              <span className="text-xs text-secondary-text">Ph.D Scholars Completed</span>
             </div>
             <div>
               <span className="block text-2xl font-bold text-primary">10+</span>
-              <span className="text-xs text-secondary-text">University MOUs</span>
+              <span className="text-xs text-secondary-text">College & University MOUs</span>
             </div>
           </div>
         </div>

@@ -1,15 +1,10 @@
 "use client";
 
-import { useState } from "react";
 import Container from "@/components/ui/Container";
-import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
-import Badge from "@/components/ui/Badge";
-import Modal from "@/components/ui/Modal";
 import FadeUp from "@/components/animations/FadeUp";
 import Stagger, { StaggerItem } from "@/components/animations/Stagger";
-import { Microscope, FlaskConical, Dna, Brain, Leaf, ShieldAlert, Sliders, Layers, Layout, Info } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { Microscope, FlaskConical, Dna, Brain, Leaf, ShieldAlert } from "lucide-react";
 
 const domains = [
   {
@@ -109,88 +104,7 @@ const domains = [
   },
 ];
 
-const facilities = [
-  {
-    title: "UV-Vis Spectrophotometer",
-    category: "Instruments",
-    desc: "Analytical scan device measuring absorbance profiles across UV and visible light bandwidths.",
-    specs: [
-      "Double beam scanning optics",
-      "Wavelength range: 190nm - 1100nm",
-      "Quantitative concentration scans & enzyme kinetics software",
-    ],
-    usage: "Estimating protein concentrations, enzyme assay velocities, and phytochemical UV profiles.",
-    icon: Sliders,
-  },
-  {
-    title: "Class II Biosafety Cabinet",
-    category: "Equipment",
-    desc: "Certified biosafety cabinet ensuring operator, product, and environmental protection during pathogen tests.",
-    specs: [
-      "99.999% efficiency HEPA filter circulation",
-      "UV germicidal lamp for cleanroom sterilization",
-      "Zoned negative pressure exhaust vector",
-    ],
-    usage: "Safe handling of pathogenic isolates, clinical samples, and cell culture passages.",
-    icon: Microscope,
-  },
-  {
-    title: "PCR Thermocycler",
-    category: "Instruments",
-    desc: "Precision thermal gradient block optimized for DNA template amplification sequences.",
-    specs: [
-      "Peltier-based temperature blocks",
-      "Gradient range: 30°C - 99°C",
-      "96-well format supporting microtubes and plates",
-    ],
-    usage: "Metagenomic DNA amplification, pathogenic genotype identification, and gene markers verification.",
-    icon: Layers,
-  },
-  {
-    title: "Autoclave Sterilizer",
-    category: "Equipment",
-    desc: "Vertical high-pressure steam sterilizer for decontamination and agar media preparation.",
-    specs: [
-      "Max operating pressure: 15-20 psi",
-      "Temperature settings up to 121°C",
-      "Auto release valve safety mechanisms",
-    ],
-    usage: "Sterilizing prepared culture media, glassware, and safe disposal of microbial wastes.",
-    icon: Microscope,
-  },
-  {
-    title: "Horizontal Laminar Air Flow",
-    category: "Equipment",
-    desc: "Working chamber designed to prevent particulate contamination of sterile cultures.",
-    specs: [
-      "Ultra-clean horizontal air sweep velocity",
-      "Washable polyurethane pre-filter",
-      "Built-in gas/gas-cock fixtures",
-    ],
-    usage: "Fungal culture inoculations, media plate pouring, and sterile solution transfers.",
-    icon: Layout,
-  },
-  {
-    title: "Analytical HPLC System",
-    category: "Instruments",
-    desc: "High-performance liquid chromatography setup for separation and identification of extract compounds.",
-    specs: [
-      "Isocratic & gradient solvent delivery pumps",
-      "High-sensitivity UV detector module",
-      "Manual and auto loop injectors support",
-    ],
-    usage: "Phytochemical screening, drug purity tests, and compound separation projects.",
-    icon: Sliders,
-  },
-];
-
 export default function ResearchPage() {
-  const [filter, setFilter] = useState("all");
-  const [selectedFacility, setSelectedFacility] = useState<typeof facilities[0] | null>(null);
-
-  const categories = ["all", "Instruments", "Equipment"];
-  const filteredFacilities = filter === "all" ? facilities : facilities.filter((f) => f.category === filter);
-
   return (
     <div className="space-y-24">
       {/* Page Header */}
@@ -210,7 +124,7 @@ export default function ResearchPage() {
       </section>
 
       {/* Domains Detailed List */}
-      <section>
+      <section className="pb-24">
         <Container>
           <Stagger className="space-y-12">
             {domains.map((dom, index) => {
@@ -270,116 +184,6 @@ export default function ResearchPage() {
           </Stagger>
         </Container>
       </section>
-
-      {/* Embedded Laboratory Facilities Section */}
-      <section className="py-20 border-t border-border-custom/40 bg-light-bg/30">
-        <Container>
-          <SectionHeading
-            eyebrow="Infrastructure"
-            title="Laboratory Facilities & Equipment"
-            description="Browse our collection of scientific instruments, biosafety chambers, autoclave systems, and HPLC chromatography analyzers."
-          />
-
-          {/* Tab Filter */}
-          <div className="flex justify-center gap-4 mb-12">
-            {categories.map((tab) => (
-              <button
-                key={tab}
-                onClick={() => setFilter(tab)}
-                className={`px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-md transition-all duration-300 border ${filter === tab
-                    ? "bg-primary text-white border-transparent shadow-md"
-                    : "bg-white text-secondary-text border-border-custom hover:bg-slate-50"
-                  }`}
-              >
-                {tab === "all" ? "All Equipment" : tab}
-              </button>
-            ))}
-          </div>
-
-          {/* Facilities Grid */}
-          <motion.div layout className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <AnimatePresence mode="popLayout">
-              {filteredFacilities.map((fac) => {
-                const Icon = fac.icon;
-                return (
-                  <motion.div
-                    layout
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.9 }}
-                    transition={{ duration: 0.4 }}
-                    key={fac.title}
-                  >
-                    <Card
-                      onClick={() => setSelectedFacility(fac)}
-                      className="cursor-pointer h-full p-6 border border-border-custom bg-white hover:border-accent  transition-all group flex flex-col justify-between"
-                    >
-                      <div className="space-y-4 text-left">
-                        <div className="flex justify-between items-start">
-                          <div className="w-10 h-10 rounded-md bg-accent/15 text-accent flex items-center justify-center">
-                            <Icon className="w-5 h-5" />
-                          </div>
-                          <Badge variant="outline" className="text-[10px]">{fac.category}</Badge>
-                        </div>
-                        <h3 className="text-base font-bold text-primary-text group-hover:text-primary transition-colors duration-300">
-                          {fac.title}
-                        </h3>
-                        <p className="text-xs text-secondary-text leading-relaxed line-clamp-2">
-                          {fac.desc}
-                        </p>
-                      </div>
-
-                      <div className="pt-4 border-t border-border-custom/50 mt-4 flex justify-between items-center text-[10px] font-semibold text-accent uppercase tracking-wider">
-                        <span>Specifications</span>
-                        <Info className="w-3.5 h-3.5" />
-                      </div>
-                    </Card>
-                  </motion.div>
-                );
-              })}
-            </AnimatePresence>
-          </motion.div>
-        </Container>
-      </section>
-
-      {/* Lightbox Modal */}
-      <Modal
-        isOpen={!!selectedFacility}
-        onClose={() => setSelectedFacility(null)}
-        title={selectedFacility?.title}
-      >
-        {selectedFacility && (
-          <div className="space-y-6 text-left">
-            <div className="flex gap-2">
-              <Badge variant="accent">{selectedFacility.category}</Badge>
-              <Badge variant="primary">ISO 9001 APPROVED</Badge>
-            </div>
-
-            <p className="text-sm text-secondary-text leading-relaxed">
-              {selectedFacility.desc}
-            </p>
-
-            <div className="space-y-2.5">
-              <span className="block text-xs font-bold text-primary uppercase tracking-wider">Technical Specifications:</span>
-              <ul className="space-y-2 text-sm text-secondary-text">
-                {selectedFacility.specs.map((spec, i) => (
-                  <li key={i} className="flex gap-2 items-start">
-                    <span className="w-1.5 h-1.5 rounded-full bg-accent mt-2 shrink-0" />
-                    <span>{spec}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="space-y-2.5 pt-4 border-t border-border-custom/50">
-              <span className="block text-xs font-bold text-primary uppercase tracking-wider">Core Applications:</span>
-              <p className="text-sm text-secondary-text leading-relaxed">
-                {selectedFacility.usage}
-              </p>
-            </div>
-          </div>
-        )}
-      </Modal>
     </div>
   );
 }

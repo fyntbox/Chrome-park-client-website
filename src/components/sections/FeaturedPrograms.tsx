@@ -5,7 +5,7 @@ import SectionHeading from "../ui/SectionHeading";
 import Card from "../ui/Card";
 import Button from "../ui/Button";
 import Stagger, { StaggerItem } from "../animations/Stagger";
-import { GraduationCap, Code, Shield, BookOpen, Clock, Calendar } from "lucide-react";
+import { GraduationCap, Code, Shield, BookOpen } from "lucide-react";
 
 const programs = [
   {
@@ -72,18 +72,6 @@ export default function FeaturedPrograms() {
                     <p className="text-xs text-secondary-text leading-relaxed">
                       {program.description}
                     </p>
-
-                    {/* Metadata details */}
-                    <div className="pt-4 border-t border-border-custom/50 space-y-2 text-xs text-secondary-text">
-                      <div className="flex items-center gap-2">
-                        <Clock className="w-3.5 h-3.5 text-accent" />
-                        <span>Duration: {program.duration}</span>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <Calendar className="w-3.5 h-3.5 text-primary" />
-                        <span>Eligible: {program.eligibility}</span>
-                      </div>
-                    </div>
                   </div>
 
                   <div className="pt-6">

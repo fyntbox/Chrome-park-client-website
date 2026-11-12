@@ -6,24 +6,24 @@ import FadeUp from "../animations/FadeUp";
 
 const stats = [
   {
-    value: 15,
+    value: 18,
     suffix: " Years",
     label: "Academic Legacy",
   },
   {
-    value: 35,
+    value: 50,
     suffix: "+",
-    label: "Journal Publications",
+    label: "Ph.D Scholars Completed",
   },
   {
     value: 500,
     suffix: "+",
-    label: "Scholars Coached",
+    label: "PG Student Training",
   },
   {
     value: 10,
     suffix: "+",
-    label: "University MOUs",
+    label: "College & University MOUs",
   },
 ];
 
