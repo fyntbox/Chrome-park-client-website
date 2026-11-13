@@ -8,6 +8,9 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "outline" | "ghost" | "link";
   size?: "sm" | "md" | "lg";
   href?: string;
+  download?: boolean | string;
+  target?: string;
+  rel?: string;
   className?: string;
   icon?: ReactNode;
   iconPosition?: "left" | "right";
@@ -25,6 +28,9 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       icon,
       iconPosition = "right",
       sweep = false,
+      download,
+      target,
+      rel,
       ...props
     },
     ref
@@ -69,6 +75,21 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     );
 
     if (href) {
+      if (download) {
+        return (
+          <a
+            href={href}
+            download={download}
+            target={target}
+            rel={rel}
+            className={twMerge(
+              clsx(baseStyles, variants[variant], sizes[size], className)
+            )}
+          >
+            {content}
+          </a>
+        );
+      }
       return (
         <Link
           href={href}
