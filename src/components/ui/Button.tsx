@@ -75,13 +75,18 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     );
 
     if (href) {
-      if (download) {
+      if (
+        download ||
+        target === "_blank" ||
+        href.startsWith("http") ||
+        /\.(jpg|jpeg|png|gif|pdf|svg)$/i.test(href)
+      ) {
         return (
           <a
             href={href}
             download={download}
             target={target}
-            rel={rel}
+            rel={rel || (target === "_blank" ? "noopener noreferrer" : undefined)}
             className={twMerge(
               clsx(baseStyles, variants[variant], sizes[size], className)
             )}
@@ -93,6 +98,8 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       return (
         <Link
           href={href}
+          target={target}
+          rel={rel}
           className={twMerge(
             clsx(baseStyles, variants[variant], sizes[size], className)
           )}

@@ -152,21 +152,21 @@ export default function ResearchPage() {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Button
                 href="/chromopark-research-services.jpg"
-                download="Chromopark-Research-Services.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="secondary"
                 sweep
-                icon={<Download className="w-4 h-4" />}
+                icon={<Eye className="w-4 h-4" />}
               >
-                Download Services Flyer
+                Open Flyer in New Tab
               </Button>
               <Button
                 href="/chromopark-research-services.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
+                download="Chromopark-Research-Services.jpg"
                 variant="outline"
-                icon={<Eye className="w-4 h-4" />}
+                icon={<Download className="w-4 h-4" />}
               >
-                View Flyer
+                Download Flyer
               </Button>
             </div>
           </FadeUp>
@@ -277,10 +277,21 @@ export default function ResearchPage() {
               <div className="flex flex-wrap gap-3 shrink-0">
                 <Button
                   href="/chromopark-research-services.jpg"
-                  download="Chromopark-Research-Services.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   variant="secondary"
                   sweep
                   size="lg"
+                  icon={<Eye className="w-5 h-5" />}
+                >
+                  Open Flyer in New Tab
+                </Button>
+                <Button
+                  href="/chromopark-research-services.jpg"
+                  download="Chromopark-Research-Services.jpg"
+                  variant="outline"
+                  size="lg"
+                  className="bg-white/10 text-white border-white/20 hover:bg-white/20 hover:text-white"
                   icon={<Download className="w-5 h-5" />}
                 >
                   Download Flyer
