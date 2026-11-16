@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/programs",
     "/publications",
+    "/collaborations",
     "/research",
     "/contact",
   ];

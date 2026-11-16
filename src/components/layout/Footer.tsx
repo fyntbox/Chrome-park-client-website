@@ -100,6 +100,11 @@ export default function Footer() {
                   Publications Archive
                 </Link>
               </li>
+              <li>
+                <Link href="/collaborations" className="text-slate-400 hover:text-white transition-colors duration-200">
+                  Industry Collaborations
+                </Link>
+              </li>
             </ul>
           </div>
 

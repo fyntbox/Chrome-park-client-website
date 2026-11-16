@@ -15,6 +15,7 @@ const navLinks = [
   { name: "Programs", href: "/programs" },
   { name: "Research", href: "/research" },
   { name: "Publications", href: "/publications" },
+  { name: "Collaborations", href: "/collaborations" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -52,7 +53,7 @@ export default function Navbar() {
           <Logo />
 
           {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               return (
