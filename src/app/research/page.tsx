@@ -6,106 +6,124 @@ import Button from "@/components/ui/Button";
 import FadeUp from "@/components/animations/FadeUp";
 import Stagger, { StaggerItem } from "@/components/animations/Stagger";
 import {
-  Microscope,
   Dna,
+  ShieldCheck,
   FlaskConical,
-  Leaf,
-  Sprout,
-  Globe,
+  Atom,
+  Microscope,
+  LineChart,
   Download,
+  Eye,
   CheckCircle2,
+  Settings,
+  Handshake,
+  Lightbulb,
 } from "lucide-react";
 
 const domains = [
   {
-    title: "Microbiology",
-    icon: Microscope,
-    description:
-      "Comprehensive microbiological investigations covering pathogen identification, culture optimization, antimicrobial surveillance, and toxin characterization.",
-    topics: [
-      "Isolation and identification of microbes from various sources",
-      "Antimicrobial Resistance (AMR) Surveillance",
-      "Culture Media preparation and Optimization",
-      "Pathogen Prevalence & Profiling",
-      "Diagnostic Method Comparison",
-      "Bacterial toxin characterization from various sources",
-      "Fungal morphology and pathology studies",
-    ],
-  },
-  {
     title: "Molecular Biology",
     icon: Dna,
     description:
-      "Advanced molecular genetics, gene amplification, expression profiling, 16S sequencing, and phylogenetic analysis.",
+      "Advanced molecular diagnostics, quantitative gene amplification, SNP genotyping, and metagenomic sequencing workflows.",
     topics: [
-      "Genomic DNA isolation from bacteria, plants and animal cells",
-      "RNA isolation and gene expression studies",
-      "PCR-based gene amplification",
-      "Detection of SNP markers, gene expression",
-      "16S rRNA gene sequencing-based bacterial identification",
-      "Molecular detection of antibiotic resistance genes",
-      "Detection of virulence-associated genes",
-      "Molecular characterization of microorganisms",
-      "Agarose gel electrophoresis",
-      "Comparative analysis of gene sequences",
-      "Phylogenetic tree construction",
+      "PCR and Real-Time PCR (qPCR)",
+      "Reverse Transcription PCR (RT-PCR)",
+      "SNP Analysis and Genotyping",
+      "DNA Sequencing",
+      "Metagenome sequencing & SNP",
     ],
   },
   {
-    title: "Biochemistry",
+    title: "Immunology",
+    icon: ShieldCheck,
+    description:
+      "High-precision antibody testing, western blotting, biomarker quantifications, and custom immunoassay research studies.",
+    topics: [
+      "ELISA",
+      "Western Blot",
+      "Immunoassays and Related Studies",
+    ],
+  },
+  {
+    title: "Chemical & Compound Analysis",
     icon: FlaskConical,
     description:
-      "Biomolecular analysis, enzyme kinetics, metabolic chemistry, oxidative stress, and biochemical toxicology.",
+      "Comprehensive chromatographic separations, mass spectrometry, spectral screening, and elemental material profiling.",
     topics: [
-      "Carbohydrate Biochemistry",
-      "Protein Biochemistry",
-      "Enzymology",
-      "Lipid Biochemistry",
-      "Antioxidant and Oxidative Stress Studies",
-      "Phytochemical and Plant Biochemistry",
-      "Clinical Biochemistry",
-      "Biochemical Toxicology",
-      "Analytical Biochemistry",
+      "Phytochemical Analysis",
+      "Pharmacological Compound Analysis",
+      "HPLC",
+      "HPTLC",
+      "GC-MS",
+      "LC-MS",
+      "FTIR, SEM, TEM, EDX",
+      "XRD, DLS and Zeta Potential",
     ],
   },
   {
-    title: "Herbal Research",
-    icon: Leaf,
+    title: "Nanotechnology",
+    icon: Atom,
     description:
-      "Secondary metabolite extractions, antioxidant evaluations, therapeutic formulations, and green nanoparticle synthesis.",
+      "Nanomaterial formulation via chemical and green synthesis routes, alongside nanoscale morphology and zeta potential characterization.",
     topics: [
-      "Soxhlet extraction of secondary metabolites",
-      "Qualitative phytochemical screenings (tannins, flavonoids)",
-      "In-vitro antioxidant evaluations (DPPH, FRAP assays)",
-      "Synergistic anti-inflammatory herbal formulation trials",
-      "Nutraceutical product compounding and formulation",
-      "Alternative therapeutic formulation bio-evaluations",
-      "Cosmetic herbal raw ingredient testing",
-      "Synthesis of nanoparticles with herbal extracts",
+      "Nanoparticles synthesis: Chemical / Wet-Chemical Routes",
+      "Nanoparticles synthesis: Green / Biological Synthesis",
+      "Characterization: FTIR, SEM, TEM, EDX, DLX, Zeta potential and XRD",
     ],
   },
   {
-    title: "Food & Agricultural Microbiology",
-    icon: Sprout,
+    title: "In Vitro Study",
+    icon: Microscope,
     description:
-      "Applied microbiology focused on agricultural productivity, plant-microbe interactions, and food pathogen control.",
+      "Rigorous therapeutic efficacy screening, antioxidant evaluation, anti-inflammatory profiling, and nanotoxicity assessment.",
     topics: [
-      "Food Safety & Contamination",
-      "Antimicrobial Plant Extracts",
-      "Enzyme Production",
-      "Plant-Microbiome Interactions",
+      "Anticancer",
+      "Antioxidant",
+      "Antimicrobial",
+      "Anti-inflammatory",
+      "Antidiabetic",
+      "Neuroprotective",
+      "Wound healing",
+      "Nanotoxicity",
     ],
   },
   {
-    title: "Environmental & Applied Microbiology",
-    icon: Globe,
+    title: "In Vitro Cell Line Analysis",
+    icon: LineChart,
     description:
-      "Environmental remediation, water quality indicators, aquatic assessments, and soil biodiversity surveys.",
+      "Standardized cell proliferation, viability testing, dual staining assays, and apoptosis fragmentation analysis on cell lines.",
     topics: [
-      "Bioremediation",
-      "Water Quality Assessment",
-      "Soil Biodiversity",
+      "MTT Assay",
+      "Resazurin (Alamar Blue) Assay",
+      "Trypan Blue Exclusion Assay",
+      "Acridine Orange/Ethidium Bromide (AO/EtBr) Staining",
+      "DNA Fragmentation Assay",
+      "DAPI Staining",
     ],
+  },
+];
+
+const pillars = [
+  {
+    title: "Expert Support",
+    icon: Microscope,
+    desc: "Hands-on guidance from senior doctoral researchers.",
+  },
+  {
+    title: "State-of-the-Art Facilities",
+    icon: Settings,
+    desc: "Equipped with HPLC, PCR, and analytical instrumentation.",
+  },
+  {
+    title: "Reliable & Accurate Results",
+    icon: Handshake,
+    desc: "Strict adherence to scientific standards and validation protocols.",
+  },
+  {
+    title: "Customized Solutions",
+    icon: Lightbulb,
+    desc: "Tailored project frameworks for academic and industrial goals.",
   },
 ];
 
@@ -116,25 +134,39 @@ export default function ResearchPage() {
       <section className="bg-gradient-to-b from-[#0b3c5d]/5 to-transparent py-16">
         <Container className="text-center space-y-6">
           <FadeUp>
+            <span className="text-xs font-bold uppercase tracking-wider text-accent bg-accent/10 px-3 py-1 rounded-full inline-block">
+              Analytical & Molecular Biology Services / Training
+            </span>
+          </FadeUp>
+          <FadeUp delay={0.05}>
             <h1 className="text-4xl md:text-5xl font-extrabold text-primary-text">
-              Research Domains
+              Research & Analytical Solutions
             </h1>
           </FadeUp>
           <FadeUp delay={0.1}>
             <p className="text-base md:text-lg text-secondary-text max-w-2xl mx-auto leading-relaxed">
-              Explore our core focus areas in the fields of microbiology, molecular biology, biochemistry, herbal research, food & agricultural microbiology, and environmental sciences.
+              Advanced Analytical Solutions for Research, Diagnostics and Drug Discovery. From Analysis to Innovation.
             </p>
           </FadeUp>
-          <FadeUp delay={0.2}>
+          <FadeUp delay={0.15}>
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Button
-                href="/chromopark-research-domains.pdf"
-                download="Chromopark-Research-Domains.pdf"
+                href="/chromopark-research-services.jpg"
+                download="Chromopark-Research-Services.jpg"
                 variant="secondary"
                 sweep
                 icon={<Download className="w-4 h-4" />}
               >
-                Download Research Curriculum (PDF)
+                Download Services Flyer
+              </Button>
+              <Button
+                href="/chromopark-research-services.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+                variant="outline"
+                icon={<Eye className="w-4 h-4" />}
+              >
+                View Flyer
               </Button>
             </div>
           </FadeUp>
@@ -142,7 +174,7 @@ export default function ResearchPage() {
       </section>
 
       {/* Domains Individual Columns Grid */}
-      <section className="pb-24">
+      <section>
         <Container>
           <Stagger className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
             {domains.map((dom, index) => {
@@ -160,7 +192,7 @@ export default function ResearchPage() {
                           <Icon className="w-6 h-6" />
                         </div>
                         <span className="text-[11px] font-semibold text-slate-500 font-mono uppercase tracking-wider bg-slate-100/80 border border-slate-200/80 px-2.5 py-1 rounded">
-                          {dom.topics.length} Areas
+                          {dom.topics.length} Services
                         </span>
                       </div>
 
@@ -177,7 +209,7 @@ export default function ResearchPage() {
                       {/* Topics List */}
                       <div className="pt-4 border-t border-border-custom/60">
                         <h3 className="text-[11px] font-bold text-primary uppercase tracking-wider mb-3">
-                          Research & Training Modules:
+                          Capabilities & Workflows:
                         </h3>
                         <ul className="space-y-2.5 text-xs text-secondary-text">
                           {dom.topics.map((topic, i) => (
@@ -194,28 +226,64 @@ export default function ResearchPage() {
               );
             })}
           </Stagger>
+        </Container>
+      </section>
 
-          {/* Bottom Download CTA Box */}
-          <FadeUp delay={0.2} className="mt-16">
+      {/* Pillars / Trust Badges */}
+      <section className="bg-light-bg/40 border-y border-border-custom/50 py-16">
+        <Container>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
+            {pillars.map((item, idx) => {
+              const PIcon = item.icon;
+              return (
+                <div
+                  key={idx}
+                  className="p-6 bg-white border border-border-custom rounded-lg flex items-start gap-4 shadow-sm"
+                >
+                  <div className="w-11 h-11 rounded-md bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                    <PIcon className="w-5.5 h-5.5" />
+                  </div>
+                  <div className="space-y-1">
+                    <h4 className="text-sm font-bold text-primary-text">
+                      {item.title}
+                    </h4>
+                    <p className="text-xs text-secondary-text leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+
+      {/* Bottom Download CTA Box */}
+      <section className="pb-24">
+        <Container>
+          <FadeUp delay={0.1}>
             <div className="rounded-xl bg-gradient-to-r from-[#061d2d] to-[#0b3c5d] p-8 md:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
               <div className="space-y-2 text-center md:text-left">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold block">
+                  Chromopark for Life Science Project
+                </span>
                 <h3 className="text-xl md:text-2xl font-bold">
-                  Download Complete Research Domains & Curriculum
+                  Download Complete Services & Capabilities Flyer
                 </h3>
                 <p className="text-slate-300 text-sm max-w-2xl leading-relaxed">
-                  Get the complete official syllabus of research techniques, analytical methodologies, and project modules in PDF format.
+                  Get the official overview of our analytical solutions, molecular biology services, and cell line testing workflows.
                 </p>
               </div>
-              <div className="shrink-0">
+              <div className="flex flex-wrap gap-3 shrink-0">
                 <Button
-                  href="/chromopark-research-domains.pdf"
-                  download="Chromopark-Research-Domains.pdf"
+                  href="/chromopark-research-services.jpg"
+                  download="Chromopark-Research-Services.jpg"
                   variant="secondary"
                   sweep
                   size="lg"
                   icon={<Download className="w-5 h-5" />}
                 >
-                  Download PDF
+                  Download Flyer
                 </Button>
               </div>
             </div>
