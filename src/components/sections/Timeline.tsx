@@ -63,46 +63,50 @@ export default function Timeline() {
                   <motion.div
                     initial={{ scale: 0.6, opacity: 0 }}
                     whileInView={{ scale: 1, opacity: 1 }}
-                    viewport={{ once: true, margin: "-100px" }}
-                    transition={{ duration: 0.5, delay: 0.1 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.4, delay: 0.05 }}
                     className="absolute left-4 md:left-1/2 w-4 h-4 rounded-full bg-accent border-4 border-white shadow-md -translate-x-1/2 z-10"
                   />
 
-                  {/* Even Card (Left on Desktop) */}
-                  <div className={`w-full md:w-1/2 pl-12 md:pl-0 md:pr-12 ${isEven ? "md:text-right" : "md:opacity-0 md:pointer-events-none md:h-0 md:overflow-hidden md:py-0"}`}>
-                    {isEven && (
+                  {/* Left Column (Desktop) / Full on Mobile if Even */}
+                  {isEven ? (
+                    <div className="w-full md:w-1/2 pl-12 md:pl-0 md:pr-12 md:text-right">
                       <motion.div
-                        initial={{ x: -30, opacity: 0 }}
+                        initial={{ x: -20, opacity: 0 }}
                         whileInView={{ x: 0, opacity: 1 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.6 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5 }}
                       >
-                        <Card hoverable={false} className="inline-block text-left max-w-md bg-white border border-border-custom ">
+                        <Card hoverable={false} className="inline-block text-left max-w-md bg-white border border-border-custom">
                           <span className="text-accent font-bold text-lg block mb-1">{milestone.year}</span>
                           <h4 className="text-lg font-bold text-primary-text mb-2">{milestone.title}</h4>
                           <p className="text-sm text-secondary-text leading-relaxed">{milestone.description}</p>
                         </Card>
                       </motion.div>
-                    )}
-                  </div>
+                    </div>
+                  ) : (
+                    <div className="hidden md:block md:w-1/2 md:pr-12" aria-hidden="true" />
+                  )}
 
-                  {/* Odd Card (Right on Desktop) */}
-                  <div className={`w-full md:w-1/2 pl-12 md:pl-12 ${!isEven ? "" : "md:opacity-0 md:pointer-events-none md:h-0 md:overflow-hidden md:py-0"}`}>
-                    {!isEven && (
+                  {/* Right Column (Desktop) / Full on Mobile if Odd */}
+                  {!isEven ? (
+                    <div className="w-full md:w-1/2 pl-12 md:pl-12">
                       <motion.div
-                        initial={{ x: 30, opacity: 0 }}
+                        initial={{ x: 20, opacity: 0 }}
                         whileInView={{ x: 0, opacity: 1 }}
-                        viewport={{ once: true, margin: "-100px" }}
-                        transition={{ duration: 0.6 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5 }}
                       >
-                        <Card hoverable={false} className="inline-block text-left max-w-md bg-white border border-border-custom ">
+                        <Card hoverable={false} className="inline-block text-left max-w-md bg-white border border-border-custom">
                           <span className="text-accent font-bold text-lg block mb-1">{milestone.year}</span>
                           <h4 className="text-lg font-bold text-primary-text mb-2">{milestone.title}</h4>
                           <p className="text-sm text-secondary-text leading-relaxed">{milestone.description}</p>
                         </Card>
                       </motion.div>
-                    )}
-                  </div>
+                    </div>
+                  ) : (
+                    <div className="hidden md:block md:w-1/2 md:pl-12" aria-hidden="true" />
+                  )}
                 </div>
               );
             })}

@@ -35,9 +35,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} h-full antialiased`}
+      className={`${inter.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans text-primary-text bg-white">
+      <body className="min-h-screen flex flex-col font-sans text-primary-text bg-white">
         <SmoothScrollProvider>
           <Navbar />
           <main className="flex-grow pt-20">

@@ -2,8 +2,7 @@
 
 import { createContext, useContext, useEffect, useRef } from "react";
 import Lenis from "lenis";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import "lenis/dist/lenis.css";
 
 const SmoothScrollContext = createContext<Lenis | null>(null);
 
@@ -17,43 +16,30 @@ export default function SmoothScrollProvider({
   const lenisRef = useRef<Lenis | null>(null);
 
   useEffect(() => {
-    // Only run on client
     if (typeof window === "undefined") return;
 
-    // Register ScrollTrigger with GSAP
-    gsap.registerPlugin(ScrollTrigger);
-
     const lenis = new Lenis({
-      duration: 1.2,
+      duration: 1.1,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
+      autoRaf: true,
     });
 
     lenisRef.current = lenis;
 
-    // Sync GSAP ScrollTrigger with Lenis
-    lenis.on("scroll", () => {
-      ScrollTrigger.update();
-    });
-
-    const updateTicker = (time: number) => {
-      lenis.raf(time * 1000);
+    const onResize = () => {
+      lenis.resize();
     };
-
-    gsap.ticker.add(updateTicker);
-    gsap.ticker.lagSmoothing(0);
+    window.addEventListener("resize", onResize);
 
     return () => {
+      window.removeEventListener("resize", onResize);
       lenis.destroy();
-      gsap.ticker.remove(updateTicker);
     };
   }, []);
 
-  // eslint-disable-next-line react-hooks/refs
-  const scrollValue = lenisRef.current;
-
   return (
-    <SmoothScrollContext.Provider value={scrollValue}>
+    <SmoothScrollContext.Provider value={lenisRef.current}>
       {children}
     </SmoothScrollContext.Provider>
   );
